@@ -25,6 +25,14 @@ A Python CLI for the concept-to-3D-print workflow I use for tabletop miniatures.
 
 **Related reading:** [The Best Part Has No AI in It](/2026/05/18/best-part-has-no-ai-in-it/)
 
+### greathelm
+
+[github.com/vanonselenp/greathelm](https://github.com/vanonselenp/greathelm)
+
+A small tool for making battle maps for Greathelm. Art and a config file go in, and the same 15mm hex grid comes out every time, so two maps always match. A test checks every hex corner against the quick start sheet to within a hundredth of a millimetre. That is perhaps a bit much for something printed on card.
+
+**Related reading:** [The Only Winning Move](/2026/11/09/the-only-winning-move/)
+
 ### zsh wrapper functions
 
 [github.com/vanonselenp/zsh-functions](https://github.com/vanonselenp/zsh-functions)
@@ -71,6 +79,19 @@ The 3D step started as just Meshy, because Meshy was good enough and good enough
 - [I Built This In A Prompt Window! With A Box Of Filament!](/2026/04/22/vibe-coding-reality/)
 - [An Army of One Prompt](/2026/05/10/an-army-of-one-prompt/)
 - [Doesn't Look Like Anything to Me](/2026/05/27/doesnt-look-like-anything-to-me/)
+
+### Greathelm Travel Set
+
+![Greathelm in action](/assets/only-winning-move/02_in_play.jpg)
+
+[makerworld.com/en/models/3557493](https://makerworld.com/en/models/3557493-greathelm-travel-set-guard-v-smugglers-unofficial)
+
+An unofficial travel set for [Greathelm](https://malev-da-shinobi.itch.io/great-helm-pt), Malev Da Shinobi's micro skirmish game. It started as twelve miniatures, City Guard against Smugglers, on 15mm bases. Then it became a whole wargame in a box smaller than A5. The box was sized backwards from the A1 Mini's 180 by 180 print bed. It holds two player inserts, scatter terrain, tokens and the battle maps, and the lid has a hex grid so it doubles as a board. Lift the inserts out and the box is a dice tray. The models took a month. The box, and everything else, took two weeks once I had decided it was a box.
+
+**Toolchain:** ChatGPT (concepts and terrain STLs), [print-bench](#print-bench-pb) and Meshy (models), Claude Code (parametric box and the [greathelm](https://github.com/vanonselenp/greathelm) hex map tool), Bambu A1 Mini (FDM).
+
+**Related reading:**
+- [The Only Winning Move](/2026/11/09/the-only-winning-move/)
 
 ### MTG Jumpstart Cube Constructor
 
