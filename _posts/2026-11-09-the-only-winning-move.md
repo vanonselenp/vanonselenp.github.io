@@ -105,3 +105,14 @@ I posted it to the Greathelm subreddit and put everything printable up on [Maker
 All of this because I wanted to play a game and didn't have any models. That's a little ridiculous.
 
 I still haven't actually played the game...
+
+
+---
+
+**Links**
+
+- [Greathelm](https://malev-da-shinobi.itch.io/great-helm-pt): the micro skirmish game by Malev Da Shinobi
+- [Greathelm Travel Set on MakerWorld](https://makerworld.com/en/models/3557493-greathelm-travel-set-guard-v-smugglers-unofficial): the printable models, box, inserts and terrain
+- [greathelm](https://github.com/vanonselenp/greathelm): the battle map hex grid tool
+- [PrintBench](https://github.com/vanonselenp/print-bench): the pipeline for concept art to printable models
+- [An army of one prompt](https://www.petervanonselen.com/2026/05/10/an-army-of-one-prompt/): the previous project, shrinking Bolt Action
