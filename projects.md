@@ -2,10 +2,16 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A short, honest list of the things I have built. Tools you can clone, and builds with a story attached.
+description: A short, honest list of the things I have built. Experiments you can play, tools you can clone, and builds with a story attached.
 ---
 
-Two halves. The tools are small repos you can clone and use. The builds are bigger things I have been making, each with a thread of posts behind it.
+Three parts. The experiments run in your browser. The tools are small repos you can clone and use. The builds are bigger things I have been making, each with a thread of posts behind it.
+
+## Experiments
+
+[Play with the experiments &rarr;](/experiments/)
+
+Small games, simulations and toys that run straight in the browser. Lead a mercenary company paid by the burning candle, shout orders down a battle line that may not listen, or just send waves through a field of dots. Most work on a phone.
 
 ## Tools
 

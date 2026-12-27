@@ -15,6 +15,8 @@ Want a primer of what I have learnt about agentic engineering? [Agentic Engineer
 
 New here? [Find something that interests you... &rarr;](/start-here/)
 
+Just want to play with something? [Try the experiments &rarr;](/experiments/)
+
 </div>
 
 {% if site.posts.size > 0 %}
